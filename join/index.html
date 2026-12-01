@@ -110,12 +110,18 @@
         <h2 id="apply">Apply in about 2 minutes</h2>
         <p>Fill out the short application below. We&rsquo;ll reply by email or phone to set up a conversation. No r&eacute;sum&eacute; is required. You can also email <a href="mailto:office@doorwaypartners.com">office@doorwaypartners.com</a>.</p>
         <div class="form-card">
-          <form id="rep-application" action="https://formsubmit.co/office@doorwaypartners.com" method="POST" data-ajax="formsubmit" data-success="Application received. We will reply by email or phone to set up a conversation.">
+          <form id="rep-application" action="https://formsubmit.co/office@doorwaypartners.com" method="POST" data-ajax="formsubmit" data-ops-api="" data-success="Application received. We will reply by email or phone to set up a conversation.">
             <input type="hidden" name="_subject" value="New Rep Application &mdash; doorwaypartners.com">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_captcha" value="false">
             <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
             <input type="hidden" name="_next" value="https://doorwaypartners.com/contact/thanks/">
+            <input type="hidden" name="source" value="/join/">
+            <input type="hidden" name="utm_source" value="">
+            <input type="hidden" name="utm_medium" value="">
+            <input type="hidden" name="utm_campaign" value="">
+            <input type="hidden" name="referrer" value="">
+            <input type="hidden" name="sms_consent_version" value="sms-consent-v1-2026-12-01">
             <div class="field-row">
               <div class="field"><label for="app-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="app-name" name="name" type="text" autocomplete="name" required></div>
               <div class="field"><label for="app-email">Email address <span class="req" aria-hidden="true">*</span></label><input id="app-email" name="email" type="email" autocomplete="email" required></div>
@@ -146,6 +152,12 @@
             <div class="field">
               <label for="app-notes">Why Doorway Partners? / Notes</label>
               <textarea id="app-notes" name="notes"></textarea>
+            </div>
+            <div class="field consent-field">
+              <label class="consent" for="app-sms-consent">
+                <input id="app-sms-consent" name="sms_consent" type="checkbox" value="yes">
+                <span>Yes, text me about my application. I agree that Doorway Partners LLC may send recruiting text messages (interview scheduling, application status and onboarding reminders) to the mobile number above. Consent is not a condition of applying. Message frequency varies (about 1&ndash;4 messages a week while your application is open). Message and data rates may apply. Reply STOP to opt out or HELP for help. See our <a href="/privacy/index.html#texts">Privacy Policy</a> and <a href="/terms/index.html#texts">Terms</a>.</span>
+              </label>
             </div>
             <p class="note">By submitting this form, you agree that Doorway Partners may use the information you provide to consider you for a role, as described in our <a href="/privacy/index.html#applicants">Privacy Policy</a>. Fields marked <span class="req" aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required. Please don&rsquo;t include Social Security numbers, bank details or ID documents. Applications are sent to <a href="mailto:office@doorwaypartners.com">office@doorwaypartners.com</a>.</p>
             <button class="btn btn-primary btn-block" type="submit">Send application</button>
